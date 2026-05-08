@@ -1,0 +1,29 @@
+# Copilot Instructions
+
+## Arhitektura
+- Backend kod se nalazi u src/backend
+- Frontend kod se nalazi u src/frontend
+- API kontroleri su u src/backend/api
+- Biznis logika je u src/backend/services
+- Pristup podacima je u src/backend/infrastructure
+- Modeli su u src/backend/domain
+
+## Struktura projekta
+- Frontend sadrži UI komponente i klijentsku logiku
+- Backend sadrži API, validaciju, i poslovna pravila
+- Konfiguracija se nalazi u config/
+- Testovi su u tests/
+
+## Bezbednost
+- Uvek validirati korisnički unos
+- Ne koristiti hardkodirane tajne
+- Pratiti OWASP Top 10 principe
+
+## Code smernice
+- Koristiti dependency injection
+- Preferirati async obrasce
+- Obavezno rukovanje greškama u servisima
+
+## Očekivani odgovori
+- Referencirati konkretne fajlove i metode
+- Izbegavati generička objašnjenja
